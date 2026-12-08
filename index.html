@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fix'it Prefix - Servis Laptop & Cuci Habuk</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header Navigation (Mobile-Ready) -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <!-- Logo Syarikat -->
+            <a href="#" class="logo">
+                <span class="logo-text">Fix'it <span>Prefix</span></span>
+            </a>
+
+            <!-- Mobile Toggle Menu Button -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">
+                ☰
+            </button>
+
+            <!-- Navigation Links (Hidden on Mobile till Clicked) -->
+            <nav class="nav-menu" id="navMenu">
+                <a href="#masalah" class="nav-link">Masalah Laptop</a>
+                <a href="#kenapa-kami" class="nav-link">Kenapa Kami</a>
+                <a href="#tawaran" class="nav-link">Tawaran Kami</a>
+                <a href="#testimoni" class="nav-link">Testimoni</a>
+                <!-- Nombor Telefon (Hanya terpapar dalam menu drop-down di mobile) -->
+                <a href="tel:+60149967838" class="phone-link-mobile">
+                    📞 +60 14-996 7838
+                </a>
+                <a href="https://wa.me/60149967838?text=Hi%20Fix'it%20Prefix.%20Laptop%20clean%20like%20new%3F" target="_blank" class="btn btn-whatsapp-mobile">
+                    💬 WhatsApp Kami
+                </a>
+            </nav>
+
+            <!-- Desktop-Only Actions (Hidden on Mobile Screen) -->
+            <div class="nav-actions">
+                <a href="tel:+60149967838" class="phone-link">
+                    📞 +60 14-996 7838
+                </a>
+                <a href="https://wa.me/60149967838?text=Hi%20Fix'it%20Prefix.%20Laptop%20clean%20like%20new%3F" target="_blank" class="btn btn-whatsapp">
+                    💬 WhatsApp Kami
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section (Mobile Optimized Video-BG) -->
+    <section class="hero-section">
+        <!-- Background Video Layer -->
+        <div class="video-container">
+            <video autoplay loop muted playsinline id="heroVideo">
+                <source src="img/speedramp after.mp4" type="video/mp4">
+                Skrin anda tidak menyokong tag video HTML5.
+            </video>
+            <!-- Gelap + Biru Overlay supaya teks jelas -->
+            <div class="video-overlay"></div>
+        </div>
+
+        <!-- Content Layer Over Video -->
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge-tag">UiTM Cawangan Melaka • Kampus Alor Gajah</span>
+                <h1 class="hero-title">LAPTOP SLOW & PANAS?<br><span class="highlight">KAMI SETTLEKAN!</span></h1>
+                <p class="hero-subtitle">
+                    Servis laptop & cuci habuk profesional, cepat, dan diyakini. Sesuai untuk pelajar & warga sekitar Melaka!
+                </p>
+                <!-- Call-To-Action Buttons (Stacked naturally on mobile) -->
+                <div class="hero-cta">
+                    <a href="#tawaran" class="btn btn-secondary">Lihat Tawaran</a>
+                    <a href="https://wa.me/60149967838?text=Hi%20Fix'it%20Prefix.%20Laptop%20clean%20like%20new%3F" target="_blank" class="btn btn-whatsapp-hero">
+                        💬 +60 14-996 7838 / Hubungi WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen 1: Masalah Laptop Lama -->
+    <section id="masalah" class="problem-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Tanda-Tanda Awal</span>
+                <h2 class="section-title">Laptop Anda Alami <span class="highlight">Masalah Ini?</span></h2>
+                <p class="section-subtitle">
+                    Jangan tunggu sampai motherboard rosak! Kenali simptom biasa laptop yang penuh habuk dan thermal paste kering.
+                </p>
+            </div>
+
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">🔥</div>
+                    <h3>Cepat Panas (Overheating)</h3>
+                    <p>Bahagian keyboard dan bawah laptop terasa bahang walaupun baru buka browser atau buat assignment.</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">💨</div>
+                    <h3>Kipas Bising Macam Jet</h3>
+                    <p>Bunyi kipas berpusing terlalu kuat sebab habuk tebal menyekat laluan angin keluar dari heatsink.</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">🐌</div>
+                    <h3>Slow, Lag & Sangkut</h3>
+                    <p>Buka Word, Chrome, atau software editing ambil masa lama dan kerap "Not Responding" bila suhu tinggi.</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">⚡</div>
+                    <h3>Tiba-Tiba Terpadam</h3>
+                    <p>Laptop auto-shutdown sendiri semasa tengah buat kerja penting atau render video akibat haba melampau.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen 2: Kenapa Pilih Kami (Split Layout + Background Corak) -->
+    <section id="kenapa-kami" class="why-section">
+        <div class="container">
+            <div class="why-layout">
+                <!-- Bahagian Kiri: Kad Utama Berwarna Navy -->
+                <div class="why-banner">
+                    <span class="why-banner-tag">Kelebihan Fix'it Prefix</span>
+                    <h2 class="why-banner-title">Kenapa Ramai Pelajar Pilih <span class="highlight">Servis Kami?</span></h2>
+                    <p class="why-banner-desc">
+                        Kami faham anda perlukan laptop siap cepat untuk siapkan assignment, presentation, dan projek tanpa risau kos melambung.
+                    </p>
+
+                    <ul class="why-highlights">
+                        <li>✓ Siap pantas pada hari yang sama</li>
+                        <li>✓ Laporan gambar sebelum & selepas servis</li>
+                        <li>✓ Khidmat terus di sekitar UiTM Alor Gajah</li>
+                    </ul>
+
+                    <a href="https://wa.me/60149967838?text=Hi%20Fix'it%20Prefix.%20Laptop%20clean%20like%20new%3F" target="_blank" class="btn btn-why-cta">
+                        💬 Tanya Kami Sekarang
+                    </a>
+                </div>
+
+                <!-- Bahagian Kanan: 4 Senarai Kelebihan Bernombor -->
+                <div class="why-list">
+                    <div class="why-item">
+                        <div class="why-item-badge">
+                            <span class="why-num">01</span>
+                            <span class="why-emoji">🛵</span>
+                        </div>
+                        <div class="why-item-content">
+                            <h3>Pickup & Delivery Terus ke Kolej</h3>
+                            <p>Tak perlu susah payah keluar kampus. Kami ambil dan hantar terus ke kolej atau kawasan sekitar UiTM Lendu.</p>
+                        </div>
+                    </div>
+
+                    <div class="why-item">
+                        <div class="why-item-badge">
+                            <span class="why-num">02</span>
+                            <span class="why-emoji">📸</span>
+                        </div>
+                        <div class="why-item-content">
+                            <h3>Bukti Gambar Before & After</h3>
+                            <p>Kerja telus dan jujur! Kami hantar gambar habuk dicuci dan proses tukar thermal paste terus ke WhatsApp anda.</p>
+                        </div>
+                    </div>
+
+                    <div class="why-item">
+                        <div class="why-item-badge">
+                            <span class="why-num">03</span>
+                            <span class="why-emoji">❄️</span>
+                        </div>
+                        <div class="why-item-content">
+                            <h3>Thermal Paste Berprestasi Tinggi</h3>
+                            <p>Menggunakan thermal paste berkualiti supaya suhu CPU & GPU turun ketara dan laptop kembali senyap serta laju.</p>
+                        </div>
+                    </div>
+
+                    <div class="why-item">
+                        <div class="why-item-badge">
+                            <span class="why-num">04</span>
+                            <span class="why-emoji">💸</span>
+                        </div>
+                        <div class="why-item-content">
+                            <h3>Harga Bajet & Mesra Pelajar</h3>
+                            <p>Tiada caj tersembunyi. Pakej harga yang sangat berbaloi dan mampu milik untuk pelajar serta warga Alor Gajah.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen 3: Tawaran Kami -->
+    <section id="tawaran" class="offer-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Pakej & Harga</span>
+                <h2 class="section-title">Tawaran <span class="highlight">Servis Kami</span></h2>
+                <p class="section-subtitle">
+                    Pilih pakej servis laptop atau tambah servis printing dokumen dengan kaedah penyerahan pilihan anda.
+                </p>
+            </div>
+
+            <!-- Kad Pakej Servis Laptop -->
+            <div class="package-grid">
+                <!-- Pakej 1: RM39 -->
+                <div class="package-card" data-package="Pakej Cuci Dalaman (Dust Cleaning)" data-price="39">
+                    <div class="package-top">
+                        <div class="package-price">RM39</div>
+                        <span class="package-badge badge-popular">POPULAR</span>
+                    </div>
+                    <h3 class="package-title">Pakej Cuci Dalaman</h3>
+                    <span class="package-sub">(Dust Cleaning)</span>
+                    <p class="package-desc">
+                        Pembersihan debu dan kotoran dalaman laptop secara menyeluruh untuk mengelakkan overheat.
+                    </p>
+                    <button type="button" class="btn package-btn">Pilih Pakej</button>
+                </div>
+
+                <!-- Pakej 2: RM79 -->
+                <div class="package-card" data-package="Pakej Cuci + Thermal Paste" data-price="79">
+                    <div class="package-top">
+                        <div class="package-price">RM79</div>
+                        <span class="package-badge badge-recommended">RECOMMENDED</span>
+                    </div>
+                    <h3 class="package-title">Pakej Cuci + Thermal Paste</h3>
+                    <span class="package-sub">(Full Servicing & Repaste)</span>
+                    <p class="package-desc">
+                        Pembersihan debu penuh + penukaran thermal paste baharu berkualiti tinggi untuk prestasi optimum.
+                    </p>
+                    <button type="button" class="btn package-btn">Pilih Pakej</button>
+                </div>
+            </div>
+
+            <!-- Sub-seksyen: Servis Printing & Kaedah Penyerahan -->
+            <div class="addon-wrapper">
+                <h3 class="addon-heading">Servis Printing & Kaedah Penyerahan</h3>
+
+                <!-- Kad Servis Printing Document -->
+                <div class="printing-card" id="printingCard">
+                    <div class="printing-header">
+                        <h4>Servis Printing Document</h4>
+                        <button type="button" class="printing-toggle-btn" id="togglePrintingBtn">
+                            Pilih Servis Printing
+                        </button>
+                    </div>
+
+                    <div class="printing-controls" id="printingControls">
+                        <div class="form-group">
+                            <label for="printType">Jenis Cetakan:</label>
+                            <select id="printType" class="form-control">
+                                <option value="0.30" data-label="Hitam Putih - 1 Sisi (RM0.30/helai)">Hitam Putih - 1 Sisi (RM0.30/helai)</option>
+                                <option value="0.50" data-label="Hitam Putih - Bolak-Balik (RM0.50/helai)">Hitam Putih - Bolak-Balik (RM0.50/helai)</option>
+                                <option value="0.50" data-label="Warna - 1 Sisi (RM0.50/helai)">Warna - 1 Sisi (RM0.50/helai)</option>
+                                <option value="1.00" data-label="Warna - Bolak-Balik (RM1.00/helai)">Warna - Bolak-Balik (RM1.00/helai)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="pageCount">Jumlah Muka Surat / Helai:</label>
+                            <input type="number" id="pageCount" class="form-control" min="1" value="1">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kad Kaedah Penyerahan -->
+                <div class="delivery-card">
+                    <h4 class="delivery-heading">Kaedah Penyerahan:</h4>
+
+                    <label class="delivery-option selected">
+                        <input type="radio" name="deliveryMethod" value="0" data-label="Walk-in / Drop-off (RM0.00 - Percuma)" checked>
+                        <div class="delivery-info">
+                            <strong>Walk-in / Drop-off (RM0.00 - Percuma)</strong>
+                            <span>Serah laptop atau ambil sendiri hasil print di Kolej Tun Kudu.</span>
+                        </div>
+                    </label>
+
+                    <label class="delivery-option">
+                        <input type="radio" name="deliveryMethod" value="2" data-label="Pickup & Delivery Dalam UiTM (+RM2.00)">
+                        <div class="delivery-info">
+                            <strong>Pickup & Delivery Dalam UiTM (+RM2.00)</strong>
+                            <span>Pengambilan laptop atau penghantaran kertas print terus ke bilik/asrama anda di UiTM.</span>
+                        </div>
+                    </label>
+                </div>
+
+                <!-- Ringkasan Harga & Butang Tempah WhatsApp -->
+                <div class="order-summary-bar">
+                    <div class="summary-details">
+                        <span class="summary-label">Anggaran Jumlah Keseluruhan:</span>
+                        <div class="summary-total" id="totalPriceDisplay">RM0.00</div>
+                        <p class="summary-note" id="summaryNote">Sila pilih pakej servis atau servis printing di atas.</p>
+                    </div>
+                    <a href="https://wa.me/60149967838?text=Hi%20Fix'it%20Prefix.%20Laptop%20clean%20like%20new%3F" target="_blank" id="orderWhatsappBtn" class="btn btn-whatsapp-order">
+                        💬 Tempah via WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kumpulan Skrin Penuh: Testimoni + Footer (Tiada Bocor dari Seksyen Atas) -->
+    <div class="bottom-viewport-group">
+        <!-- Seksyen 4: Testimoni Pelanggan (Background Gelap Navy) -->
+        <section id="testimoni" class="testimonial-section">
+            <div class="container">
+                <div class="section-header testimonial-header">
+                    <span class="section-tag testimonial-tag">Maklum Balas Pelanggan</span>
+                    <h2 class="section-title testimonial-title">Apa Kata <span class="highlight">Pelanggan Kami?</span></h2>
+                    <p class="section-subtitle testimonial-subtitle">
+                        Dipercayai oleh pelajar UiTM Alor Gajah dan komuniti sekitar untuk servis laptop yang pantas serta telus.
+                    </p>
+                </div>
+
+                <div class="testimonial-grid">
+                    <!-- Testimoni 1 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-top">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <span class="testimonial-service">Cuci + Thermal Paste</span>
+                        </div>
+                        <p class="testimonial-quote">
+                            "Laptop gaming saya dulu kipas bising macam nak terbang & panas masa buat editing. Lepas repaste dengan Fix'it Prefix, terus senyap dan suhu turun banyak!"
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">AF</div>
+                            <div class="author-info">
+                                <strong>Aiman Farhan</strong>
+                                <span>Pelajar Mass Comm, UiTM Lendu</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimoni 2 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-top">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <span class="testimonial-service">Cuci Dalaman + Pickup</span>
+                        </div>
+                        <p class="testimonial-quote">
+                            "Sangat memudahkan sebab ada pickup & delivery terus depan kolej. Siap hantar gambar habuk sebelum dan selepas cuci kat WhatsApp. Harga pun memang bajet student."
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">NI</div>
+                            <div class="author-info">
+                                <strong>Nurul Izzati</strong>
+                                <span>Kolej Tun Kudu, UiTM Alor Gajah</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimoni 3 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-top">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <span class="testimonial-service">Cuci + Servis Printing</span>
+                        </div>
+                        <p class="testimonial-quote">
+                            "Hantar laptop untuk servis sekali dengan print report assignment. Dua-dua siap cepat pada hari sama dan hasil kerja memang kemas. Confirm repeat lagi!"
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">DH</div>
+                            <div class="author-info">
+                                <strong>Daniel Hakim</strong>
+                                <span>Pelajar UiTM Cawangan Melaka</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Kolum 1: Jenama -->
+                    <div class="footer-brand">
+                        <a href="#" class="footer-logo">Fix'it <span>Prefix</span></a>
+                        <p class="footer-desc">
+                            Servis pembersihan dalaman laptop, penukaran thermal paste, dan printing dokumen pantas khas untuk pelajar UiTM Cawangan Melaka & warga Alor Gajah.
+                        </p>
+                    </div>
+
+                    <!-- Kolum 2: Pautan Pantas -->
+                    <div class="footer-links">
+                        <h4>Navigasi</h4>
+                        <a href="#masalah">Masalah Laptop</a>
+                        <a href="#kenapa-kami">Kenapa Kami</a>
+                        <a href="#tawaran">Tawaran Kami</a>
+                        <a href="#testimoni">Testimoni</a>
+                    </div>
+
+                    <!-- Kolum 3: Hubungi & Lokasi -->
+                    <div class="footer-contact">
+                        <h4>Hubungi Kami</h4>
+                        <p>📍 Kolej Tun Kudu, UiTM Cawangan Melaka, Kampus Alor Gajah</p>
+                        <a href="tel:+60149967838" class="footer-contact-link">📞 +60 14-996 7838</a>
+                        <a href="https://wa.me/60149967838?text=Hi%20Fix'it%20Prefix.%20Laptop%20clean%20like%20new%3F" target="_blank" class="btn btn-footer-wa">
+                            💬 Chat di WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Fix'it Prefix. Hak Cipta Terpelihara.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Hubungan ke fail JS asing -->
+    <script src="index.js"></script>
+</body>
+</html>
